@@ -1,0 +1,61 @@
+{
+  "splits": {
+    "train": {
+      "parameters": [
+        10000,
+        4
+      ],
+      "observables": [
+        10000,
+        10,
+        2
+      ],
+      "observables_flat": [
+        10000,
+        20
+      ],
+      "expert_stats": [
+        10000,
+        8
+      ]
+    },
+    "val": {
+      "parameters": [
+        500,
+        4
+      ],
+      "observables": [
+        500,
+        10,
+        2
+      ],
+      "observables_flat": [
+        500,
+        20
+      ],
+      "expert_stats": [
+        500,
+        8
+      ]
+    },
+    "test": {
+      "parameters": [
+        300,
+        4
+      ],
+      "observables": [
+        300,
+        10,
+        2
+      ],
+      "observables_flat": [
+        300,
+        20
+      ],
+      "expert_stats": [
+        300,
+        8
+      ]
+    }
+  }
+}

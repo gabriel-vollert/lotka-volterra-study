@@ -1,0 +1,14 @@
+{
+  "arm": "expert",
+  "label": "Hand-crafted stats",
+  "seed": 1,
+  "condition_dim": 8,
+  "n_test": 300,
+  "n_posterior_samples": 1000,
+  "load_wall_s": 0.49197700002696365,
+  "sample_wall_s": 2.9904506250750273,
+  "metrics_wall_s": 1.0451473749708384,
+  "sample_per_obs_ms": 9.968168750250092,
+  "sample_per_draw_ms": 0.00996816875025009,
+  "timestamp_utc": "2026-06-15T08:30:32.907848+00:00"
+}

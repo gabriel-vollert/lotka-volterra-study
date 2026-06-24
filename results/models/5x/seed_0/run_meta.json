@@ -1,0 +1,15 @@
+{
+  "arm": "5x",
+  "label": "5 x d_theta",
+  "seed": 0,
+  "condition_mode": "summary",
+  "summary_dim": 20,
+  "condition_dim": 20,
+  "epochs": 100,
+  "batch_size": 128,
+  "n_train": 10000,
+  "train_wall_s": 546.2004280419787,
+  "seconds_per_epoch": 5.462004280419787,
+  "device": "CPU",
+  "timestamp_utc": "2026-06-14T15:55:33.032287+00:00"
+}

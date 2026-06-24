@@ -1,0 +1,107 @@
+INFO:bayesflow:Using backend 'tensorflow'
+Evaluating arm=none seed=0
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.95s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.95s/batch]
+INFO:bayesflow:Sampling completed in 2.97 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.0s (9.9 ms/obs)
+Evaluating arm=half seed=0
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00, 16.51batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.79s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.79s/batch]
+INFO:bayesflow:Sampling completed in 2.86 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=2.9s (9.5 ms/obs)
+Evaluating arm=1x seed=0
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00, 16.81batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.79s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.79s/batch]
+INFO:bayesflow:Sampling completed in 2.86 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=2.9s (9.5 ms/obs)
+Evaluating arm=2x seed=0
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00, 16.45batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.69s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.69s/batch]
+INFO:bayesflow:Sampling completed in 2.75 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=2.8s (9.2 ms/obs)
+Evaluating arm=5x seed=0
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00, 16.20batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.85s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.85s/batch]
+INFO:bayesflow:Sampling completed in 2.92 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=2.9s (9.7 ms/obs)
+Evaluating arm=expert seed=0
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.92s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.92s/batch]
+INFO:bayesflow:Sampling completed in 2.93 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=2.9s (9.8 ms/obs)
+Evaluating arm=none seed=1
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.86s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.86s/batch]
+INFO:bayesflow:Sampling completed in 2.86 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=2.9s (9.5 ms/obs)
+Evaluating arm=half seed=1
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00, 16.36batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.92s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.92s/batch]
+INFO:bayesflow:Sampling completed in 2.99 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.0s (10.0 ms/obs)
+Evaluating arm=1x seed=1
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00,  5.35batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00,  5.34batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.88s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.88s/batch]
+INFO:bayesflow:Sampling completed in 3.08 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.1s (10.3 ms/obs)
+Evaluating arm=2x seed=1
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00,  6.39batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00,  6.39batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.99s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.99s/batch]
+INFO:bayesflow:Sampling completed in 3.15 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.1s (10.5 ms/obs)
+Evaluating arm=5x seed=1
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00, 16.17batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:03<00:00,  3.01s/batch]Sampling: 100%|██████████| 1/1 [00:03<00:00,  3.01s/batch]
+INFO:bayesflow:Sampling completed in 3.08 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.1s (10.3 ms/obs)
+Evaluating arm=expert seed=1
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  3.00s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  3.00s/batch]
+INFO:bayesflow:Sampling completed in 3.00 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.0s (10.0 ms/obs)
+Evaluating arm=none seed=2
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:03<00:00,  3.02s/batch]Sampling: 100%|██████████| 1/1 [00:03<00:00,  3.02s/batch]
+INFO:bayesflow:Sampling completed in 3.02 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.0s (10.1 ms/obs)
+Evaluating arm=half seed=2
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00, 13.12batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  3.00s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  3.00s/batch]
+INFO:bayesflow:Sampling completed in 3.08 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.1s (10.3 ms/obs)
+Evaluating arm=1x seed=2
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00, 16.18batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.98s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.98s/batch]
+INFO:bayesflow:Sampling completed in 3.05 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.1s (10.2 ms/obs)
+Evaluating arm=2x seed=2
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00,  6.29batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00,  6.28batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.89s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  2.89s/batch]
+INFO:bayesflow:Sampling completed in 3.06 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.1s (10.2 ms/obs)
+Evaluating arm=5x seed=2
+Summarizing:   0%|          | 0/1 [00:00<?, ?batch/s]Summarizing: 100%|██████████| 1/1 [00:00<00:00, 16.13batch/s]
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:03<00:00,  3.03s/batch]Sampling: 100%|██████████| 1/1 [00:03<00:00,  3.03s/batch]
+INFO:bayesflow:Sampling completed in 3.09 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.1s (10.3 ms/obs)
+Evaluating arm=expert seed=2
+Sampling:   0%|          | 0/1 [00:00<?, ?batch/s]Sampling: 100%|██████████| 1/1 [00:02<00:00,  3.00s/batch]Sampling: 100%|██████████| 1/1 [00:02<00:00,  3.00s/batch]
+INFO:bayesflow:Sampling completed in 3.00 seconds.
+WARNING:bayesflow:Using new default normalize='prior' for a more dynamic range. To reproduce previous behavior, set normalize='range'.
+  sample_wall_s=3.0s (10.0 ms/obs)
+Wrote /Users/gabrielvollert/Desktop/Seminar Thesis/Simulation/results/metrics/all_metrics.csv
+Wrote /Users/gabrielvollert/Desktop/Seminar Thesis/Simulation/results/metrics/runtimes.csv
+Figures saved to /Users/gabrielvollert/Desktop/Seminar Thesis/Simulation/results/figures
+FULL_SWEEP_COMPLETE

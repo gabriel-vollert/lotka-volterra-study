@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.matplotlib/
+.DS_Store
+
+docs/*.aux
+docs/*.log
+docs/*.toc
+docs/*.out
+docs/*.blg

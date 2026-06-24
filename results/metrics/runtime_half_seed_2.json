@@ -1,0 +1,14 @@
+{
+  "arm": "half",
+  "label": "1/2 x d_theta",
+  "seed": 2,
+  "condition_dim": 2,
+  "n_test": 300,
+  "n_posterior_samples": 1000,
+  "load_wall_s": 0.6720668749185279,
+  "sample_wall_s": 2.921500041964464,
+  "metrics_wall_s": 1.0243116660276428,
+  "sample_per_obs_ms": 9.73833347321488,
+  "sample_per_draw_ms": 0.009738333473214879,
+  "timestamp_utc": "2026-06-15T08:30:41.959803+00:00"
+}

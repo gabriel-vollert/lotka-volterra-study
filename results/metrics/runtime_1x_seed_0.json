@@ -1,0 +1,14 @@
+{
+  "arm": "1x",
+  "label": "1 x d_theta",
+  "seed": 0,
+  "condition_dim": 4,
+  "n_test": 300,
+  "n_posterior_samples": 1000,
+  "load_wall_s": 0.6247423749882728,
+  "sample_wall_s": 3.0553101249970496,
+  "metrics_wall_s": 1.017481833929196,
+  "sample_per_obs_ms": 10.1843670833235,
+  "sample_per_draw_ms": 0.010184367083323499,
+  "timestamp_utc": "2026-06-15T08:29:50.271203+00:00"
+}

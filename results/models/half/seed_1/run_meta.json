@@ -1,0 +1,15 @@
+{
+  "arm": "half",
+  "label": "1/2 x d_theta",
+  "seed": 1,
+  "condition_mode": "summary",
+  "summary_dim": 2,
+  "condition_dim": 2,
+  "epochs": 100,
+  "batch_size": 128,
+  "n_train": 10000,
+  "train_wall_s": 549.9791055420646,
+  "seconds_per_epoch": 5.499791055420647,
+  "device": "CPU",
+  "timestamp_utc": "2026-06-14T16:09:15.142279+00:00"
+}

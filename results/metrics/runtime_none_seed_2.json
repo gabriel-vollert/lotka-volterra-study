@@ -1,0 +1,14 @@
+{
+  "arm": "none",
+  "label": "No summary net",
+  "seed": 2,
+  "condition_dim": 20,
+  "n_test": 300,
+  "n_posterior_samples": 1000,
+  "load_wall_s": 0.4022711249999702,
+  "sample_wall_s": 2.971085791941732,
+  "metrics_wall_s": 1.0232107910560444,
+  "sample_per_obs_ms": 9.903619306472441,
+  "sample_per_draw_ms": 0.00990361930647244,
+  "timestamp_utc": "2026-06-15T08:30:37.324130+00:00"
+}
